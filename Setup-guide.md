@@ -33,3 +33,8 @@ NOTE: follow instructions given by _rvm_ command in order to finish the installa
     bundle install
     cd ../api
     bundle install
+    mkdir tmp
+    mkdir tmp/sockets
+    mkdir tmp/pids
+    mkdir log
+  
