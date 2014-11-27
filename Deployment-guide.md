@@ -12,6 +12,13 @@ Only recommended for testing
 
 ### Nginx server deployment
 
-Recommended for non-testing purposes
+Recommended for non-testing purposes.
+
+First of all it is necessary to configure Nginx properly. A _nginx.conf_ file can be found in _api/nginx.conf.example_
+
+After configuring it, execute this:
+    
+    sudo service nginx restart
+    unicorn -c unicorn.rb -D
 
 Once the server is up the GUI is accessible using a web browser, introducing the server address in the browser bar (e.g localhost:9292). 
