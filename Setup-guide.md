@@ -6,10 +6,12 @@ The environment requirements to correctly install and deploy LMS WebGUI.
 # **Dependendencies**
 
 **Mongo Database**
+
     sudo apt-get install mongodb
 
 **Nginx proxy server**
-    sudo apt-get install nginx
+    
+sudo apt-get install nginx
 
 **Ruby Version Manager**
     
