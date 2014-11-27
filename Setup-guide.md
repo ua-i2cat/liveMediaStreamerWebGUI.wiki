@@ -17,6 +17,7 @@ The environment requirements to correctly install and deploy LMS WebGUI.
 
     sudo apt-get install libcurl
     curl -sSL https://get.rvm.io | bash -s stable
+    rvm
 
-NOTE: follow instructions given by [[RVM|http://rvm.io]] installation process. If doubts, check RVM [[installation guide|http://rvm.io/rvm/install]].
+NOTE: follow instructions given by _rvm_ command in order to finish the installation process. If doubts, check RVM [[installation guide|http://rvm.io/rvm/install]].
     
