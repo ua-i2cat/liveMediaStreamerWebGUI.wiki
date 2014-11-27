@@ -21,4 +21,9 @@ After configuring it, execute this:
     sudo service nginx restart
     unicorn -c unicorn.rb -D
 
-Once the server is up the GUI is accessible using a web browser, introducing the server address in the browser bar (e.g localhost:9292). 
+### Using the web front-end
+
+Once the server is up the GUI is accessible using a web browser, introducing the server address in the browser bar. 
+
+* Rack default port is 9292 (e.g localhost:9292)
+* Nginx port is 80 (e.g localhost)
