@@ -11,7 +11,7 @@ The environment requirements to correctly install and deploy LMS WebGUI.
 
 **Nginx proxy server**
     
-sudo apt-get install nginx
+    sudo apt-get install nginx
 
 **Ruby Version Manager**
     
