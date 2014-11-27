@@ -20,4 +20,15 @@ The environment requirements to correctly install and deploy LMS WebGUI.
     rvm
 
 NOTE: follow instructions given by _rvm_ command in order to finish the installation process. If doubts, check RVM [[installation guide|http://rvm.io/rvm/install]].
-    
+
+**Ruby**
+    rvm install 2.0.0
+    rvm use 2.0.0
+
+# **LMS WebGUI**
+
+    git clone https://github.com/ua-i2cat/livemediastreamerwebgui.git
+    cd livemediastreamerwebgui/rmixer
+    bundle install
+    cd ../api
+    bundle install
