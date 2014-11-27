@@ -28,6 +28,8 @@ NOTE: follow instructions given by _rvm_ command in order to finish the installa
 
 # **LMS WebGUI**
 
+Clone the repository and install ruby dependencies
+
     git clone https://github.com/ua-i2cat/livemediastreamerwebgui.git
     cd livemediastreamerwebgui/rmixer
     bundle install
