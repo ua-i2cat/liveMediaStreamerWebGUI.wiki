@@ -16,7 +16,7 @@ The environment requirements to correctly install and deploy LMS WebGUI.
 
 **Ruby Version Manager**
 
-    sudo apt-get install libcurl
+    sudo apt-get install libcurl3
     curl -sSL https://get.rvm.io | bash -s stable
     rvm
 
