@@ -33,5 +33,13 @@ After configuring it, execute this:
 
 Once the server is up, the GUI is accessible using a web browser, introducing the server address in the browser address bar. 
 
-* Rack default port is 9292 (e.g localhost:9292)
+* Rack default port is 9292 (e.g [[localhost:9292|http://localhost:9292]])
 * Nginx port is 80 (e.g [[localhost|http://localhost]])
+
+A simple command line to capture from v4l would be
+
+    ffmpeg -f v4l2 -framerate 25 -video_size 640x480 -i /dev/video0 -vcodec libx264 -f rtp rtp://localhost:5004
+
+To add this stream to the LMS, click on the _+ Add RTP input_ button and set the mixer channel where you want to assign this input and the recevier port, in this example, 5004 we assigned at the ffmpeg command above.
+
+To view the LMS output you can use any of the provided urls clicking the _Output URIs_ with VLC.
