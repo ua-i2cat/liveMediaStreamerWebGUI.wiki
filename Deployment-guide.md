@@ -23,7 +23,7 @@ After configuring it, execute this:
 
 ### Using the web front-end
 
-Once the server is up, the GUI is accessible using a web browser, introducing the server address in the browser bar. 
+Once the server is up, the GUI is accessible using a web browser, introducing the server address in the browser address bar. 
 
 * Rack default port is 9292 (e.g localhost:9292)
 * Nginx port is 80 (e.g localhost)
