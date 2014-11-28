@@ -40,6 +40,6 @@ A simple command line to capture from v4l would be
 
     ffmpeg -f v4l2 -framerate 25 -video_size 640x480 -i /dev/video0 -vcodec libx264 -f rtp rtp://localhost:5004
 
-To add this stream to the LMS, click on the _+ Add RTP input_ button and set the mixer channel where you want to assign this input and the recevier port, in this example, 5004 we assigned at the ffmpeg command above.
+To add this stream to the LMS, click on the _+ Add RTP input_ button and set the LMS channel where you want to assign this input and the recevier port, in this example, 5004 we've assigned at the ffmpeg command above.
 
-To view the LMS output you can use any of the provided urls clicking the _Output URIs_ with VLC.
+To view the LMS output you can use any of the provided uris clicking the _Output URIs_ with VLC.
