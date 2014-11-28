@@ -41,4 +41,5 @@ Clone the repository and install ruby dependencies
     mkdir tmp/sockets
     mkdir tmp/pids
     mkdir log
-  
+
+Follow up with the [Deployment-guide|Deployment-guide] to start using LMS
