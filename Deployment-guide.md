@@ -3,18 +3,19 @@
 * [[Live Media Streamer|https://github.com/ua-i2cat/liveMediaStreamer]] MUST be installed in usr/local/ in order to use LMS webGUI.
 * Web GUI tested on Google Chrome and Mozilla Firefox web browsers
 
-### Rack server deployment
+There are two servers you can use to run the LMS WebGUI.
 
-Only recommended for testing
+Rack server, recommended for testing and Nginx recommended for production.
+
+### Rack server deployment
 
     cd api
     rackup -p<port>
 
 ### Nginx server deployment
 
-Recommended for non-testing purposes.
-
-First of all it is necessary to configure Nginx properly. A _nginx.conf_ file can be found in _.../livemediastreamerwebgui/api/nginx.conf.example_
+Before using Ngnix it has to be configured. An example file is provided at _.../livemediastreamerwebgui/api/nginx.conf.example_. To set it up, copy this example file to the default Ngnix configuration location.
+    sudo cp /path/to/livemediastreamerwebgui/api/nginx.conf.example /etc/nginx/nginx.conf
 
 After configuring it, execute this:
     
