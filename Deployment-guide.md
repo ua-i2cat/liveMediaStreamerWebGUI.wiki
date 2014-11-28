@@ -3,7 +3,9 @@
 * [[Live Media Streamer|https://github.com/ua-i2cat/liveMediaStreamer]] MUST be installed in usr/local/ in order to use LMS webGUI.
 * Web GUI tested on Google Chrome and Mozilla Firefox web browsers
 
-There are two servers you can use to run the LMS WebGUI.
+There are two servers you can use to run the LMS WebGUI:
+* Rack server, recommended for testing
+* Nginx server, recommended for production
 
 Rack server, recommended for testing and Nginx recommended for production.
 
