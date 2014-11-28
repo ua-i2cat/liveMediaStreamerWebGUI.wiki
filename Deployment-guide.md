@@ -15,7 +15,13 @@ Rack server, recommended for testing and Nginx recommended for production.
 ### Nginx server deployment
 
 Before using Ngnix it has to be configured. An example file is provided at _.../livemediastreamerwebgui/api/nginx.conf.example_. To set it up, copy this example file to the default Ngnix configuration location.
+
     sudo cp /path/to/livemediastreamerwebgui/api/nginx.conf.example /etc/nginx/nginx.conf
+
+Edit the _/etc/nginx/nginx.conf_ file using your favorite editor and modify the following lines properly. You only need to set them to the path where you have downloaded the LMS WebGUI.
+
+    server unix:**/path/to**/livemediastreamerwebgui/api/tmp/sockets/unicorn.sock
+    root **/path/to**/livemediastreamerwebgui/api/public;
 
 After configuring it, execute this:
     
