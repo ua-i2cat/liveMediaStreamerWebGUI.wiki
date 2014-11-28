@@ -7,8 +7,6 @@ There are two servers you can use to run the LMS WebGUI:
 * Rack server, recommended for testing
 * Nginx server, recommended for production
 
-Rack server, recommended for testing and Nginx recommended for production.
-
 ### Rack server deployment
 
     cd api
