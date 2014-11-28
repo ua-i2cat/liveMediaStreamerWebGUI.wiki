@@ -14,7 +14,7 @@ Rack server, recommended for testing and Nginx recommended for production.
 
 ### Nginx server deployment
 
-Before using Ngnix, it has to be configured. An example file is provided at _.../livemediastreamerwebgui/api/nginx.conf.example_. To set it up, copy this example file to the default Ngnix configuration location.
+Before using Ngnix, it has to be configured. An example configuration file is provided at _.../livemediastreamerwebgui/api/nginx.conf.example_. To set it up, copy this example file to the default Ngnix configuration location.
 
     sudo cp /path/to/livemediastreamerwebgui/api/nginx.conf.example /etc/nginx/nginx.conf
 
