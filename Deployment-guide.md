@@ -14,7 +14,7 @@ Only recommended for testing
 
 Recommended for non-testing purposes.
 
-First of all it is necessary to configure Nginx properly. A _nginx.conf_ file can be found in _../livemediastreamerwebgui/api/nginx.conf.example_
+First of all it is necessary to configure Nginx properly. A _nginx.conf_ file can be found in _.../livemediastreamerwebgui/api/nginx.conf.example_
 
 After configuring it, execute this:
     
