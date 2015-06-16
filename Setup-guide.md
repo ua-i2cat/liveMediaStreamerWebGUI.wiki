@@ -23,10 +23,11 @@ The environment requirements to correctly install and deploy LMS WebGUI.
 
 NOTE: follow instructions given by _rvm_ command in order to finish the installation process. If doubts, check RVM [[installation guide|http://rvm.io/rvm/install]].
 
-**Ruby**
+**Ruby and bundle gem**
 
     rvm install 2.0.0
     rvm use 2.0.0
+    gem install bundle
 
 # **LMS WebGUI**
 
