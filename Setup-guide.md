@@ -25,8 +25,8 @@ NOTE: follow instructions given by _rvm_ command in order to finish the installa
 
 **Ruby and bundle gem**
 
-    rvm install 2.0.0
-    rvm use 2.0.0
+    rvm install 2.3.0
+    rvm use 2.3.0
     gem install bundle
 
 # **LMS WebGUI**
